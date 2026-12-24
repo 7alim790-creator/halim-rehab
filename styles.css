@@ -9,3 +9,36 @@ html, body, body *,
 button, input, select, textarea {
     font-family: 'Cairo', sans-serif !important;
 }
+
+/* V5 responsive marketing and mobile layout */
+html,body{max-width:100%;margin:0}
+.brand>div{flex:1;min-width:0}
+.brand small{display:block;overflow-wrap:anywhere;line-height:1.5}
+.brand button{flex:0 0 44px;padding:0}
+.brand img{flex-shrink:0}
+.toolbar button,.actions button,.actions a{white-space:normal;overflow-wrap:anywhere;line-height:1.5;min-width:0}
+#marketing{background:#087e87;color:white;border-color:#087e87}
+#marketingDialog{box-sizing:border-box;background:var(--panel)!important;color:var(--ink)!important;border-color:var(--border)!important;max-height:85dvh!important;overscroll-behavior:contain}
+#marketingDialog::backdrop{background:#071522aa}
+#marketingDialog textarea{resize:vertical;max-height:42dvh}
+.name{min-width:0;overflow-wrap:anywhere}
+@media(max-width:700px){
+main{padding:10px 12px}
+header{padding:10px 12px}
+.brand{gap:8px}
+.brand h1{font-size:17px}
+.brand small{font-size:10px}
+.brand img{width:38px;height:38px}
+.toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.toolbar button{width:100%;padding:9px 6px;font-size:12px;white-space:normal;min-height:44px}
+main>.toolbar>#marketing{grid-column:1/-1;font-size:14px;min-height:46px}
+.categories button{min-width:0;min-height:44px;padding:7px 9px;line-height:1.5}
+.categories b{flex-shrink:0}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.actions a,.actions button{text-align:center;min-height:44px;padding:8px 5px;font-size:12px}
+.resulthead{gap:8px;font-size:15px}
+.resulthead button{white-space:normal;max-width:48%}
+#marketingDialog{width:calc(100% - 24px)!important;padding:12px!important;margin:auto}
+#marketingDialog textarea,#marketingDialog input,#marketingDialog select{font-size:16px}
+#marketingDialog .toolbar button{font-size:13px}
+}
